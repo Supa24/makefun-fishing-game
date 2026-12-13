@@ -1,0 +1,20 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Tide Lanterns — Estuary Angler</title>
+<meta name="description" content="A dawn estuary fishing game: cast from a lantern pier, fight fish on a tension line, log your catch and upgrade your tackle day by day.">
+<style>
+  html, body { margin: 0; height: 100%; overflow: hidden; background: #0d1626; }
+  #game { position: fixed; inset: 0; width: 100%; height: 100%; display: block; touch-action: none; cursor: pointer; }
+  /* Read aloud, never shown: the status line screen readers announce. */
+  #status { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); white-space: nowrap; }
+</style>
+</head>
+<body>
+<canvas id="game" aria-label="Tide Lanterns, an estuary fishing game. Aim with the arrow keys or mouse, hold space to charge a cast and release to throw, press space the moment a fish bites, then hold and release to keep line tension in the sweet spot while reeling. L opens the catch log, B the tackle shop, M mutes, R toggles reduced motion."></canvas>
+<p id="status" role="status" aria-live="polite"></p>
+<script type="module" src="./src/main.js"></script>
+</body>
+</html>
